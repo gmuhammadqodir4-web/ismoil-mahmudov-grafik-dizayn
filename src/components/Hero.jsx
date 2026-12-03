@@ -39,7 +39,7 @@ const Hero = () => {
               
               <div className="speaker-circle">
                 <img 
-                  src="./image.png" 
+                  src="https://www.marvel-exhibition.com/_astro/marvel_exhibition_keyart.DnBARycZ_ZxAaBs.jpg" 
                   alt="Ismoil Mahmudjonov" 
                   className="speaker-img"
                 />
