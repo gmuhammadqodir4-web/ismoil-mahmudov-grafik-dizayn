@@ -1,0 +1,1745 @@
+/* Umumiy header foni */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+
+.site-header {
+  background-color: #0b0d13; /* Rasmdagi to'q fon */
+  color: #ffffff;
+  padding: 20px 0;
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+  width: 100%;
+}
+
+/* Kontentni markazlash */
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Chap taraf stillari */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  text-decoration: none;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logo-main {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  color: #38bdf8; /* O harfidagi moviy aksent */
+  margin: 0 1px;
+}
+
+.logo-sub {
+  font-size: 9px;
+  letter-spacing: 3.5px;
+  color: #cccccc;
+  margin-top: 3px;
+}
+
+.header-tagline {
+  font-size: 13px;
+  line-height: 1.3;
+  color: #e2e8f0;
+  margin: 0;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  padding-left: 15px;
+}
+
+/* O'ng taraf stillari */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.contact-label {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.contact-phone {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-phone:hover {
+  color: #38bdf8;
+}
+
+.phone-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid #ffffff;
+  border-radius: 6px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.phone-icon-box:hover {
+  background-color: #38bdf8;
+  border-color: #38bdf8;
+  color: #0b0d13;
+}
+
+/* Mobil qurilmalar uchun moslashuvchanlik (Responsive) */
+@media (max-width: 768px) {
+  .header-tagline {
+    display: none; /* Kichik ekranlarda matnni yashirish */
+  }
+
+  .contact-phone {
+    font-size: 15px;
+  }
+
+  .logo-main {
+    font-size: 20px;
+  }
+}
+
+/* Umumiy sozlamalar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0b0d13;
+  color: #ffffff;
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+}
+
+.hero-section {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* YUQORI ASOSIY QISM */
+.hero-top {
+  background: radial-gradient(circle at 75% 50%, #1c2230 0%, #1e41a7 100%);
+  padding: 40px 0 60px;
+  position: relative;
+}
+
+.hero-top .hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Chap taraf */
+.hero-left {
+  flex: 1;
+  z-index: 2;
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.date-badge {
+  background-color: #ffffff;
+  color: #0b0d13;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 6px 14px;
+  border-radius: 3px;
+}
+
+.time-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #94a3b8;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.online-badge {
+  background-color: #ef4444;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.5);
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.05;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+
+.hero-subtitle {
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 8px;
+  color: #e2e8f0;
+  margin-bottom: 32px;
+}
+
+.author-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.lightning-icon {
+  font-size: 24px;
+  color: #ef4444;
+}
+
+.author-text p {
+  font-size: 16px;
+  color: #cbd5e1;
+  margin-bottom: 2px;
+}
+
+.author-text strong {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* O'ng taraf (Spiker va doiralar) */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.speaker-wrapper {
+  position: relative;
+  width: 380px;
+  height: 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+.ring-outer {
+  width: 430px;
+  height: 430px;
+}
+
+.ring-inner {
+  width: 395px;
+  height: 395px;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.speaker-circle {
+  width: 350px;
+  height: 350px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.speaker-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Suzuvchi ikonkalar */
+.float-badge {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 800;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.badge-ai {
+  top: 25px;
+  left: -15px;
+  width: 56px;
+  height: 56px;
+  background-color: #330000;
+  color: #ff9a00;
+  border: 2px solid #ff9a00;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+.badge-ps {
+  top: 55px;
+  right: -20px;
+  width: 56px;
+  height: 56px;
+  background-color: #001e36;
+  color: #31a8ff;
+  border: 2px solid #31a8ff;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+.badge-pen {
+  bottom: 35px;
+  left: 5px;
+  width: 62px;
+  height: 62px;
+  background-color: #ffffff;
+  border: 5px solid #84cc16;
+  border-radius: 50%;
+}
+
+/* PASTKI QISM */
+.hero-bottom {
+  background-color: #131720;
+  padding: 35px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bottom-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.benefits-title {
+  color: #38bdf8;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.benefits-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.benefits-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  color: #e2e8f0;
+}
+
+.check-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid #ffffff;
+  border-radius: 4px;
+  font-size: 11px;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+/* Narx va Tugma */
+.cta-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.price-tag {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.price-free {
+  color: #38bdf8;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.price-old {
+  color: #94a3b8;
+  font-size: 20px;
+  text-decoration: line-through;
+}
+
+.cta-button {
+  background: linear-gradient(90deg, #38bdf8 0%, #2dd4bf 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 18px 48px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(56, 189, 248, 0.5);
+}
+
+/* MOBIL MOSLASHUVCHANLIK (RESPONSIVE) */
+@media (max-width: 968px) {
+  .hero-top .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-meta, .author-box {
+    justify-content: center;
+  }
+
+  .hero-title {
+    font-size: 46px;
+  }
+
+  .hero-subtitle {
+    font-size: 20px;
+    letter-spacing: 4px;
+  }
+
+  .speaker-wrapper {
+    width: 300px;
+    height: 300px;
+    margin-top: 20px;
+  }
+
+  .speaker-circle {
+    width: 280px;
+    height: 280px;
+  }
+
+  .ring-outer { width: 340px; height: 340px; }
+  .ring-inner { width: 315px; height: 315px; }
+
+  .bottom-flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .cta-box {
+    align-items: center;
+    width: 100%;
+  }
+}* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0b0d13;
+  color: #ffffff;
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+.site-header {
+  background-color: #0b0d13;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  text-decoration: none;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logo-main {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  color: #38bdf8;
+  margin: 0 1px;
+}
+
+.logo-sub {
+  font-size: 9px;
+  letter-spacing: 3.5px;
+  color: #cccccc;
+  margin-top: 3px;
+}
+
+.header-tagline {
+  font-size: 13px;
+  line-height: 1.3;
+  color: #e2e8f0;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  padding-left: 15px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.contact-label {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.contact-phone {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.phone-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid #ffffff;
+  border-radius: 6px;
+  color: #ffffff;
+}
+
+/* MAIN / HERO */
+.hero-section {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-top {
+  background: radial-gradient(circle at 75% 50%, #1c2230 0%, #0b0d13 65%);
+  padding: 40px 0 60px;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.date-badge {
+  background-color: #ffffff;
+  color: #0b0d13;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 6px 14px;
+  border-radius: 3px;
+}
+
+.time-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #94a3b8;
+  font-size: 16px;
+}
+
+.online-badge {
+  background-color: #ef4444;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.5);
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.05;
+  margin-bottom: 10px;
+}
+
+.hero-subtitle {
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 8px;
+  color: #e2e8f0;
+  margin-bottom: 32px;
+}
+
+.author-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.lightning-icon {
+  font-size: 24px;
+  color: #ef4444;
+}
+
+.author-text p {
+  font-size: 16px;
+  color: #cbd5e1;
+}
+
+.author-text strong {
+  font-size: 18px;
+  color: #ffffff;
+}
+
+/* O'ng taraf (Spiker) */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.speaker-wrapper {
+  position: relative;
+  width: 380px;
+  height: 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+.ring-outer { width: 430px; height: 430px; }
+.ring-inner { width: 395px; height: 395px; border-color: rgba(255, 255, 255, 0.35); }
+
+.speaker-circle {
+  width: 350px;
+  height: 350px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+.speaker-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.float-badge {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 800;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.badge-ai {
+  top: 25px;
+  left: -15px;
+  width: 56px;
+  height: 56px;
+  background-color: #330000;
+  color: #ff9a00;
+  border: 2px solid #ff9a00;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+.badge-ps {
+  top: 55px;
+  right: -20px;
+  width: 56px;
+  height: 56px;
+  background-color: #001e36;
+  color: #31a8ff;
+  border: 2px solid #31a8ff;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+.badge-pen {
+  bottom: 35px;
+  left: 5px;
+  width: 62px;
+  height: 62px;
+  background-color: #ffffff;
+  border: 5px solid #84cc16;
+  border-radius: 50%;
+}
+
+/* PASTKI QISM */
+.hero-bottom {
+  background-color: #131720;
+  padding: 35px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bottom-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.benefits-title {
+  color: #38bdf8;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.benefits-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.benefits-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  color: #e2e8f0;
+}
+
+.check-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid #ffffff;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.cta-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.price-tag {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.price-free {
+  color: #38bdf8;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.price-old {
+  color: #94a3b8;
+  font-size: 20px;
+  text-decoration: line-through;
+}
+
+.cta-button {
+  background: linear-gradient(90deg, #38bdf8 0%, #2dd4bf 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 18px 48px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.35);
+}
+
+@media (max-width: 968px) {
+  .hero-container, .bottom-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-meta, .author-box { justify-content: center; }
+  .hero-title { font-size: 44px; }
+  .benefits-list li { text-align: left; }
+  .cta-box { align-items: center; width: 100%; }
+}
+
+/* ABOUT SECTION */
+.about-section {
+  background-color: #0b0d13;
+  padding: 80px 0 100px;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.about-header {
+  margin-bottom: 50px;
+}
+
+.about-top-line {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.about-top-line::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 2px;
+  background-color: #ffffff;
+  margin-left: 10px;
+}
+
+.icon-doc {
+  font-size: 16px;
+}
+
+.about-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title-name {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.title-main {
+  font-size: 42px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
+
+/* Сетка карточек */
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.about-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 40px 30px 30px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+}
+
+/* Круглая иконка над карточкой */
+.card-badge {
+  position: absolute;
+  top: -24px;
+  right: 30px;
+  width: 48px;
+  height: 48px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card-text {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #1e293b;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 968px) {
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .title-name {
+    font-size: 24px;
+  }
+  
+  .title-main {
+    font-size: 32px;
+  }
+}
+
+/* MASTER-KLASS BO'LIMI (QORA FON VA 3 USTUNLI GRID) */
+.mc-section {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 80px 0 100px;
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+}
+
+.mc-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Yuqori chiziqli indikator */
+.mc-header {
+  margin-bottom: 65px;
+}
+
+.mc-top-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.mc-line {
+  width: 115px;
+  height: 1.5px;
+  background-color: #ffffff;
+}
+
+.mc-dot {
+  width: 2px;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 50%;
+}
+
+.mc-dash {
+  width: 6px;
+  height: 1.5px;
+  background-color: #ffffff;
+}
+
+.mc-title {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.mc-title strong {
+  font-size: 38px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.mc-title span {
+  font-size: 36px;
+  font-weight: 300;
+  color: #e2e8f0;
+}
+
+/* 3 Ustunli setka */
+.mc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 45px;
+  row-gap: 60px;
+  align-items: center;
+}
+
+.mc-cell {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.mc-cell p {
+  font-size: 16px;
+  line-height: 1.45;
+  color: #e2e8f0;
+  margin: 0;
+}
+
+/* Dumaloq galochka */
+.circle-check {
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid #ffffff;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+/* Bonus va sovg'a qutisi */
+.bonus-cell {
+  justify-content: space-between;
+  padding-right: 30px;
+}
+
+.bonus-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.gift-box {
+  filter: drop-shadow(0 0 18px rgba(234, 179, 8, 0.35));
+  transform: rotate(-8deg);
+}
+
+/* Narx va Tugma katagi */
+.mc-cta-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.mc-price-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mc-free {
+  color: #38bdf8;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.mc-old {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 400;
+  text-decoration: line-through;
+}
+
+.mc-btn {
+  background-color: #38bdf8;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 15px 36px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.mc-btn:hover {
+  background-color: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+/* Mobil ekranlar uchun */
+@media (max-width: 968px) {
+  .mc-grid {
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+  }
+
+  .mc-title strong {
+    font-size: 28px;
+  }
+
+  .mc-title span {
+    font-size: 24px;
+  }
+
+  .bonus-cell {
+    justify-content: flex-start;
+    gap: 24px;
+  }
+}
+
+/* HERO PASTKI QISM */
+.hero-bottom {
+  background-color: #0b0d13;
+  padding: 35px 0 60px;
+}
+
+.bottom-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.benefits-title {
+  color: #38bdf8;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.benefits-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.benefits-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #e2e8f0;
+}
+
+.round-arrow-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid #ffffff;
+  border-radius: 50%;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.cta-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-right: 40px;
+}
+
+.price-tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.price-free {
+  color: #38bdf8;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.price-old {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 400;
+  text-decoration: line-through;
+}
+
+.cta-button {
+  background: linear-gradient(90deg, #38bdf8 0%, #34d399 100%);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 15px 38px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* ABOUT SECTION (ISMOIL MAHMUDJONOV HAQIDA) */
+.about-section {
+  background-color: #0b0d13;
+  padding: 50px 0 90px;
+}
+
+.about-header {
+  margin-bottom: 50px;
+}
+
+.section-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.ind-line {
+  width: 115px;
+  height: 1.5px;
+  background-color: #ffffff;
+}
+
+.ind-dot {
+  width: 2px;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 50%;
+}
+
+.ind-dash {
+  width: 6px;
+  height: 1.5px;
+  background-color: #ffffff;
+}
+
+.about-title {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.title-name {
+  font-size: 34px;
+  font-weight: 300;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.title-main {
+  font-size: 38px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.about-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 36px 28px 28px;
+  position: relative;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+}
+
+.card-badge {
+  position: absolute;
+  top: -24px;
+  right: 28px;
+  width: 48px;
+  height: 48px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card-text {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #0b0d13;
+}
+
+@media (max-width: 968px) {
+  .bottom-flex {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cta-box {
+    margin-right: 0;
+  }
+  .about-cards {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .title-name { font-size: 26px; }
+  .title-main { font-size: 30px; }
+}
+
+/* PORTFOLIO MARQUEE (RASMDAGIDEK 2 QATORLI CHEKSIZ KARUSEL) */
+.portfolio-section {
+  background-color: #000000;
+  padding: 50px 0 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.portfolio-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 35px;
+  padding: 0 20px;
+}
+
+.portfolio-indicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.p-dots {
+  display: flex;
+  gap: 3px;
+}
+
+.p-dots span {
+  width: 3px;
+  height: 2px;
+  background-color: #ffffff;
+}
+
+.portfolio-title {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Full-width qatorlar (orasida bo'sh joy yo'q) */
+.marquee-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+}
+
+.marquee-item {
+  width: 24vw; /* Ekranda bir vaqtda ~4.2 ta rasm ko'rinadi */
+  min-width: 280px;
+  aspect-ratio: 1 / 1; /* Kvadrat shakl (rasmdagidek) */
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.marquee-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Uzluksiz harakat animatsiyalari */
+.scroll-left {
+  animation: scrollLeft 30s linear infinite;
+}
+
+.scroll-right {
+  animation: scrollRight 30s linear infinite;
+}
+
+/* Sichqoncha borganda to'xtab turishi uchun */
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-title {
+    font-size: 20px;
+  }
+  .marquee-item {
+    width: 55vw;
+    min-width: 200px;
+  }
+}
+
+/* FOOTER STILLARI */
+.site-footer {
+  background-color: #0b0d13;
+  color: #ffffff;
+  padding: 30px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  width: 100%;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-tagline {
+  font-size: 13px;
+  line-height: 1.3;
+  color: #94a3b8;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  padding-left: 15px;
+  margin: 0;
+}
+
+/* Ijtimoiy tarmoq tugmalari */
+.footer-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background-color: #131720;
+  border: 1.5px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon-box:hover {
+  background-color: #38bdf8;
+  border-color: #38bdf8;
+  color: #0b0d13;
+  transform: translateY(-2px);
+}
+
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Mobil qurilmalar uchun moslashuvchanlik */
+@media (max-width: 968px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .footer-left {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-tagline {
+    border-left: none;
+    padding-left: 0;
+  }
+}
+
+/* FOOTER */
+.site-footer {
+  background-color: #0b0d13;
+  color: #ffffff;
+  padding: 35px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  width: 100%;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-tagline {
+  font-size: 13px;
+  line-height: 1.3;
+  color: #94a3b8;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  padding-left: 15px;
+  margin: 0;
+}
+
+/* Ijtimoiy tarmoqlar o'rtada */
+.footer-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #131720;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon-box:hover {
+  background-color: #38bdf8;
+  border-color: #38bdf8;
+  color: #0b0d13;
+}
+
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Mobil qurilmalar uchun */
+@media (max-width: 968px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .footer-left {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-tagline {
+    border-left: none;
+    padding-left: 0;
+  }
+}
+
+
+/* FOOTER */
+.site-footer {
+  background-color: #0b0d13;
+  color: #ffffff;
+  padding: 30px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  width: 100%;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-tagline {
+  font-size: 13px;
+  line-height: 1.3;
+  color: #94a3b8;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  padding-left: 15px;
+  margin: 0;
+}
+
+/* O'ng guruh (Ijtimoiy tarmoqlar + Telefon) */
+.footer-right-group {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background-color: #131720;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon-box:hover {
+  background-color: #38bdf8;
+  border-color: #38bdf8;
+  color: #0b0d13;
+}
+
+.footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Mobil qurilmalar uchun */
+@media (max-width: 968px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .footer-left {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-tagline {
+    border-left: none;
+    padding-left: 0;
+  }
+
+  .footer-right-group {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+
